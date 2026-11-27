@@ -100,6 +100,7 @@ class FaceScanController extends ChangeNotifier {
   int _lastEmbedMs = 0, _lastSpoofReqMs = 0;
 
   AppSettings get _settings => AppServices.settings.value;
+  int get _now => DateTime.now().millisecondsSinceEpoch;
 
   // ---- lighting ----
   /// Smoothed brightness (0–255) of the face region (or frame centre).
